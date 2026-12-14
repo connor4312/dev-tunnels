@@ -20,4 +20,5 @@ jobs:
       run: cargo build --features connections --verbose --manifest-path=rs/Cargo.toml
     - name: Run tests
       run: cargo test --features connections --verbose --manifest-path=rs/Cargo.toml
-
+    - name: Run tunnels-ssh tests
+      run: cargo test -p tunnels-ssh --verbose --manifest-path=rs/Cargo.toml
